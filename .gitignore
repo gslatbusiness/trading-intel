@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data caches (parquet/csv generated at runtime)
+backend/app/data/cache/*.parquet
+backend/app/data/cache/*.csv
+!backend/app/data/cache/.gitkeep
+
+# Generated backtest/optimization artifacts (kept under results/)
+backend/results/runs/
+
+# Node
+node_modules/
+.next/
+out/
+.npm/
+dist/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
